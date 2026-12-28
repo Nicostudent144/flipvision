@@ -12,16 +12,19 @@
 <nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
 <article>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: November 22, 2026</p>
+<p class="meta">Last updated: December 28, 2026</p>
 
 <p>FlipVision ("FlipVision", "we", "us") is an iPhone app that reviews short clips of your skateboarding tricks and gives you a score, one thing to fix and a drill. This policy explains what data the app uses, why, who processes it and the choices you have.</p>
 
 <h2>The short version</h2>
 <ul>
 <li>Your videos stay on your phone. We never upload the full video.</li>
-<li>To review a try, the app sends a small set of still frames from your clip (up to 24 reduced images) plus a few details about the try. They are used only to produce your review and we do not store them after the review is done.</li>
-<li>You don't create an account. The app signs you in anonymously with a random identifier. We don't ask for your name, email or phone number.</li>
+<li>To review a try, the app sends a small set of still frames from your clip (up to 48 reduced images) plus a few details about the try to our server and to OpenAI, whose AI scores it. They are used only to produce your review and we do not store them after the review is done. OpenAI may keep them for up to 30 days to check for abuse.</li>
+<li>If you use Ask AI, your questions and your recent scores and notes go to OpenAI too.</li>
+<li>This is on when you install the app. You can turn it off in Settings &gt; "AI reviews and Ask AI": nothing more goes to OpenAI, and new reviews, S.K.A.T.E. calls and Ask AI stop. Settings opens with a subscription. Before you subscribe, the only thing the app can send to OpenAI is the clip you film or pick at the start, and you can skip that step.</li>
+<li>You don't create an account. The app signs you in anonymously with a random identifier. We ask for a name to use in the app; a nickname is fine. We don't ask for your email or phone number.</li>
 <li>We don't show ads, we don't sell your data and we don't track you across other apps or websites.</li>
+<li>You can delete your data in the app: Settings &gt; "Delete my data". Settings doesn't open without a subscription; if you don't have one, write to us (section 8).</li>
 </ul>
 
 <h2>1. Who is responsible</h2>
@@ -30,57 +33,68 @@
 <h2>2. Data we process</h2>
 <table>
 <tr><th>Data</th><th>What it is</th><th>Why</th></tr>
-<tr><td>Videos and progress on your device</td><td>The clips you record or pick, their thumbnails, body-pose points computed on your phone, your XP, ranks, streaks, stance and trick history.</td><td>To run the app. This stays on your device and is not sent to us, except as described in the next row.</td></tr>
-<tr><td>Frames sent for review</td><td>Up to 24 still frames from the clip (JPEG, about 512 px), the body-pose points for those frames, the trick, your stance, whether you said you landed it, and the clip's duration and frame rate.</td><td>To generate your review. Frames are processed in memory and are not stored by us once the review is returned.</td></tr>
-<tr><td>Anonymous user identifier</td><td>A random ID created when you first open the app (anonymous sign-in).</td><td>To link your reviews and subscription to your install, apply the free-review limit and prevent abuse.</td></tr>
+<tr><td>Videos and progress on your device</td><td>The clips you record or pick, their thumbnails, body-pose points computed on your phone, your XP, ranks, streaks, stance and trick history, your Ask AI chat, your profile photo if you add one, and the names you type for friends in S.K.A.T.E.</td><td>To run the app. This stays on your device and is not sent to us, except as described in the next rows. Your photo leaves your phone only if you share a card that shows it.</td></tr>
+<tr><td>Frames sent for review</td><td>Up to 48 still frames from the clip (JPEG, about 512 px), the body-pose points for those frames, the trick, your stance, whether you said you landed it, what you told us you struggle with, and the clip's duration and frame rate. In S.K.A.T.E., this includes the tries of the friend you play with. Please ask them before you film.</td><td>To generate your review. Frames are processed in memory and are not stored by us once the review is returned.</td></tr>
+<tr><td>Ask AI</td><td>Your question, the last few messages of the chat, your stance, goal and level, the trick you ask about, the scores, notes and fix of that try, and the trick, score and result of up to five recent tries. We don't add your name, clips or frames.</td><td>To answer your question. We don't store the conversation on our server, only how many questions you ask per day.</td></tr>
+<tr><td>Name and onboarding answers</td><td>The name you type and what you tell us at the start: stance, level, goals, how long you've skated, how you learn, where and how often you skate, what you struggle with, and where you heard about FlipVision.</td><td>To personalize the app and the subscription screen, and to understand which skaters we help.</td></tr>
+<tr><td>App activity</td><td>Which onboarding screens you reach, which features you use, and, for each clip you send, the trick, what you said, the result, the score and facts like how long it is, whether you filmed it in the app or picked it from Photos, and roughly how old it is. No images.</td><td>To see what works, fix problems and choose which subscription screen to show.</td></tr>
+<tr><td>Anonymous user identifier</td><td>A random ID created when you first open the app (anonymous sign-in).</td><td>To link your reviews and subscription to your install, apply the free-review limit and the daily limits and prevent abuse.</td></tr>
 <tr><td>Review records</td><td>For each review: the trick, the result (score, phases, feedback text), what you said about the try, whether it used your free review, timestamps, the AI model version and technical data such as processing time and token counts. No images.</td><td>To return a saved result if you retry the same attempt, to enforce usage limits, to improve the quality of the reviews and to control costs.</td></tr>
 <tr><td>Feedback</td><td>Your thumbs up or down on a review.</td><td>To improve the reviews.</td></tr>
 <tr><td>Purchase data</td><td>Your subscription status and purchase history (product, dates, price and renewal status) linked to your anonymous ID. Apple handles payment; we never see your card details.</td><td>To unlock FlipVision Pro and manage your subscription.</td></tr>
-<tr><td>Technical data</td><td>IP address, device model, OS version and app version, as received by our service providers when the app connects to them.</td><td>To deliver the service securely and prevent abuse.</td></tr>
+<tr><td>Apple ad data</td><td>If you installed FlipVision from an ad in the App Store, which of our Apple ads it was. It comes from Apple and doesn't use your advertising identifier.</td><td>To know which of our ads work.</td></tr>
+<tr><td>Technical data</td><td>IP address, device model, OS version, app version, language and region, and the approximate location (such as city or country) worked out from the IP address, as received by our service providers when the app connects to them.</td><td>To deliver the service securely, prevent abuse and understand where our users are.</td></tr>
 </table>
 
 <h2>3. Service providers</h2>
 <p>We use these providers to run FlipVision. They process data on our behalf and only for the purposes above:</p>
 <ul>
-<li><strong>Supabase</strong> (servers in the United States): anonymous sign-in, database for review records and usage limits, and the server function that handles each review.</li>
-<li><strong>OpenAI</strong>: the AI model that looks at the frames and writes your review. Frames and try details are sent through OpenAI's API. Under OpenAI's API terms, this data is not used to train their models by default and may be kept by OpenAI for a limited period (up to 30 days) for abuse monitoring before being deleted.</li>
-<li><strong>RevenueCat</strong>: manages subscriptions and checks whether you have FlipVision Pro, using your anonymous ID and purchase data.</li>
+<li><strong>Supabase</strong> (servers in the United States): anonymous sign-in, database for review records and usage limits, and the server functions that handle each review and each Ask AI question.</li>
+<li><strong>OpenAI</strong>: the AI model that looks at the frames and writes your review, and that answers your questions in Ask AI. Frames, try details and questions are sent through OpenAI's API, without your name or your anonymous ID. Under OpenAI's API terms, this data is not used to train their models by default and may be kept by OpenAI for a limited period (up to 30 days) for abuse monitoring before being deleted.</li>
+<li><strong>Superwall</strong>: shows the subscription screen and measures how the app is used. It receives your anonymous ID, the name and answers you give us, your app activity, your subscription status and technical data.</li>
+<li><strong>RevenueCat</strong>: manages subscriptions and checks whether you have FlipVision Pro, using your anonymous ID and purchase data. It also receives the Apple ad data described above.</li>
 <li><strong>Apple</strong>: App Store payments, subscriptions and, if you allow them, notifications on your device.</li>
 </ul>
 <p>Some of these providers are located in or transfer data to the United States. Where the GDPR applies, these transfers rely on the EU–U.S. Data Privacy Framework and/or the European Commission's Standard Contractual Clauses.</p>
 
 <h2>4. Legal bases (EEA, UK and Switzerland)</h2>
 <ul>
-<li>Performance of our contract with you: reviewing your tries, anonymous sign-in, subscriptions.</li>
-<li>Legitimate interests: preventing abuse, keeping the service secure, improving review quality and controlling costs.</li>
+<li>Performance of our contract with you: reviewing your tries and answering your questions, which includes sending frames, details of the try and questions to OpenAI; anonymous sign-in; subscriptions. You can stop sending data to OpenAI at any time with the switch in Settings.</li>
+<li>Legitimate interests: preventing abuse, keeping the service secure, improving review quality, controlling costs, understanding how the app is used and which of our ads work, and personalizing the subscription screen.</li>
 <li>Legal obligations: for example, tax and accounting records related to purchases (handled mainly by Apple).</li>
 </ul>
 
 <h2>5. How long we keep data</h2>
 <ul>
-<li>Frames: not stored after the review is returned.</li>
-<li>Review records, feedback and usage data: while you use the app, and deleted or anonymized within 12 months of your last activity, unless you ask us to delete them sooner.</li>
+<li>Frames: not stored by us after the review is returned.</li>
+<li>Ask AI: the chat stays on your phone until you clear it or delete your data.</li>
+<li>Review records and feedback: while you use the app, and deleted within 12 months of your last activity, unless you delete them sooner or ask us to. After that we may keep your random ID and usage counts, with no reviews.</li>
+<li>Name, answers and app activity in Superwall: while we use Superwall to run the app, or until you delete your data or ask us to.</li>
 <li>Purchase data: as long as needed to manage your subscription and meet legal obligations.</li>
-<li>Data on your device: until you delete it in the app ("Delete all my data") or uninstall the app.</li>
+<li>Data on your device: until you delete it in the app ("Delete my data") or uninstall the app.</li>
 </ul>
+<p><strong>"Delete my data"</strong> is in Settings, which opens with a subscription. It deletes everything FlipVision keeps on your phone and your review records, feedback, usage counts and random ID on our server. We also ask Superwall to delete your data, which takes about 30 days. We keep a yes/no on your phone that says your free review was used, and your random ID on our server until Superwall accepts our request to delete your data. If you subscribe, we keep your subscription's purchase date and time, and the type and time of its recent reviews, for up to 25 hours, without your ID or your clips, so daily limits still apply. Purchase records stay with Apple and RevenueCat; write to us if you want us to delete them from RevenueCat. It doesn't cancel your subscription.</p>
+<p><strong>No subscription?</strong> Write to us (section 8 says what to include). Once we find your account, we delete the same data from our server and ask Superwall to delete it too. To remove what's on your phone, uninstall the app.</p>
 
 <h2>6. Permissions</h2>
 <ul>
-<li><strong>Camera:</strong> to record your tries.</li>
-<li><strong>Photos:</strong> to pick a clip from your library and to save share cards, only if you choose to.</li>
-<li><strong>Notifications:</strong> optional local reminders (for example, to keep your streak). They are scheduled on your device.</li>
+<li><strong>Camera:</strong> to record your tries, see tricks in AR and take your profile photo.</li>
+<li><strong>Photos:</strong> to pick a clip or a profile photo from your library and to save share cards and AR clips, only if you choose to.</li>
+<li><strong>Notifications:</strong> optional local reminders (for example, to keep your streak or, if you turn them on, to start your plan). They are scheduled on your device.</li>
 </ul>
 <p>You can change these permissions at any time in your iPhone Settings.</p>
 
 <h2>7. What we don't do</h2>
 <ul>
 <li>We don't sell or rent personal data, and we don't share it for cross-context behavioral advertising.</li>
-<li>We don't use third-party advertising or tracking, and we don't track you across other companies' apps or websites.</li>
+<li>We don't show ads in the app, and we don't track you across other companies' apps or websites.</li>
 <li>We don't use your frames to identify you or to recognize faces.</li>
 </ul>
 
 <h2>8. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR in the EU or the CCPA in California), you can ask to access, correct, delete or receive a copy of your data, object to or restrict certain processing, and withdraw consent where we rely on it. Because we don't know who you are, include the approximate dates and tricks of your reviews so we can find your records. Write to <a href="mailto:flipvision.support@gmail.com">flipvision.support@gmail.com</a>. We won't discriminate against you for exercising your rights. If you are in the EEA, you can also complain to your data protection authority; in Spain, the Agencia Española de Protección de Datos (aepd.es).</p>
+<p>Depending on where you live (for example under the GDPR in the EU or the CCPA in California), you can ask to access, correct, delete or receive a copy of your data, object to or restrict certain processing, and withdraw consent where we rely on it. The quickest way to delete your data is "Delete my data" in Settings, which opens with a subscription. If you don't have one, write to us and we'll delete your data once we find your account. For anything else, write to us before you delete your data: afterwards we can't find your records.</p>
+<p>Your account is anonymous, so tell us the name you typed in the app, roughly the day you first opened it, and the trick you picked as your goal or the approximate dates and tricks of your reviews. If you've ever bought a subscription, add the order number on Apple's receipt. We may ask for another detail. If we still can't tell which account is yours, we'll tell you: we can't delete data we can't match to you.</p>
+<p> Write to <a href="mailto:flipvision.support@gmail.com">flipvision.support@gmail.com</a>. We won't discriminate against you for exercising your rights. If you are in the EEA, you can also complain to your data protection authority; in Spain, the Agencia Española de Protección de Datos (aepd.es).</p>
 
 <h2>9. Children</h2>
 <p>FlipVision is not directed at children under 13, and we don't knowingly collect personal data from them. If you are under the age required in your country to consent to data processing, use the app with a parent or guardian's permission. If you believe a child under 13 has used the app, contact us and we'll delete the related data.</p>
@@ -89,7 +103,7 @@
 <p>Data is sent over encrypted connections (HTTPS). Access to our database is restricted, and each install can only read its own records. No system is perfectly secure, but we work to protect your data.</p>
 
 <h2>11. Changes</h2>
-<p>We may update this policy. We'll change the date at the top and, for important changes, let you know in the app.</p>
+<p>We may update this policy. We'll change the date at the top and, for important changes, let you know in the app or in the App Store's What's New notes.</p>
 
 <h2>12. Contact</h2>
 <p>Nicolas Alberdi · Spain · <a href="mailto:flipvision.support@gmail.com">flipvision.support@gmail.com</a></p>
